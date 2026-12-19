@@ -4,7 +4,7 @@
 
 ### Computer Science Graduate | GATE Qualified | Python, ML & Agentic AI
 
-Computer Science graduate (B.Tech CSE, 2026) and AICTE PG Scholarship recipient focused on machine learning workflows, deep learning, and evaluation-tested AI agents.
+Computer Science graduate (B.Tech CSE, 2026) and focused on machine learning workflows, deep learning, and evaluation-tested AI agents.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/uttej-kumar-sadanala)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/uttej-git)
